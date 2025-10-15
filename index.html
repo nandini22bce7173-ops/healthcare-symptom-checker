@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthCare Symptom Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>HealthCare Symptom Checker</h1>
+        
+        <div class="input-section">
+            <input type="text" id="symptomInput" placeholder="Enter your symptom (e.g. headache, fever)">
+            <button onclick="checkSymptom()">Check Symptoms</button>
+        </div>
+        
+        <div id="results" class="results"></div>
+        
+        <div class="disclaimer">
+            <strong>Disclaimer:</strong> This tool is for informational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of your physician with any medical questions.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
